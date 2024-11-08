@@ -1,6 +1,6 @@
 Welcome to the js wiki!
 
-# DOM Tree
+# DOM Tree Traversing
 
 JS store web page in Tree Data Structure called DOM Tree
 for creating DOM Tree, JS first parse HTML, create an Document Object and 
