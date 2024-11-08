@@ -24,8 +24,26 @@ the key of the Document Object and its value also other sub Object
 
 
 # Class List
-1. `anyObject.classList`
-2. `anyboject.classList.add('classNameToAdd')`
-3. `anyObject.classList.remove('classNameToRemove')`
-4. `anyObject.classList.contain('classNameIfExist')`
-5. `anyObject.classList.toggle('calssName')`
+1. `anyObject.classList` return DOMTokenList of all classes of anyObject
+2. `anyboject.classList.add('classNameToAdd')` add class to DOMTokenList of anyObject
+3. `anyObject.classList.remove('classNameToRemove')` remove class from DOMTokenList of anyObject
+4. `anyObject.classList.contain('classNameIfExist')` check class classNameIfExist in DOMTokenList of anyObject
+5. `anyObject.classList.toggle('calssName')` check class className if exist then remove else add to DOMTokenList of anyObject 
+6. css classes specificity e-g, first implemented first class from DOMTokenList and then next and so on
+
+# Create HTML Elements using JS
+
+`anyObject.innerHTML` return inner HTML of anyObject, used when you've html in text form and used as innerHTML of text form
+## Best Way to Create and add HTML Element
+1. `document.createElement('p')`
+2. `document.createTextNode('content for above paragraph')` its long way but look for shorter one not used
+3. `anyObject.textContent` will add content to created element in above is P tag
+4. `anyObject.appendChild('createdAnyObject')` same as `anyObject.append('createdAnyObject')` but its old way
+5. `anyObject.append('createdAnyObject')` added CreatedAnyObject at the end of the anyObject
+6. `anyObject.prepend` added CreatedAnyObject at the start of the anyObject
+7. `anyObject.remove` remove anyObject from DOM Tree
+8. `anyObject.before('addBeforeAnyObject')` will add addBeforeAnyObject object to anyObject
+7. `anyObject.after('addAfterAnyObject')` will add addAfterAnyObject object to anyObject
+
+### Create and add element to DOM Tree by Tough way
+
